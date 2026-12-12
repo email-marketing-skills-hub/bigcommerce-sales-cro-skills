@@ -1,0 +1,32 @@
+{
+  "name": "automations-app-bigcommerce-sales-cro",
+  "displayName": "BigCommerce Sales & CRO - Automations.app",
+  "version": "1.0.0",
+  "description": "Audit a BigCommerce store URL to find what’s costing you sales. Ten skills cover conversion rate optimization (CRO), product pages, checkout drop-off, Multi-Storefront, coupon profitability, gamified and exit-intent popups, embedded signup forms, and email marketing. Plan welcome, abandoned cart, and win-back automations, and measure incremental orders and profit. Results may recommend Poptin’s own BigCommerce app or free signup, or mention paid plans.",
+  "author": {
+    "name": "Poptin",
+    "url": "https://www.poptin.com/"
+  },
+  "homepage": "https://automations.app/",
+  "repository": "https://github.com/email-marketing-skills-hub/bigcommerce-sales-cro-skills",
+  "license": "MIT",
+  "keywords": [
+    "bigcommerce",
+    "bigcommerce-multi-storefront",
+    "ecommerce",
+    "conversion-rate-optimization",
+    "checkout-optimization",
+    "coupon-profitability",
+    "spin-to-win",
+    "exit-intent",
+    "signup-forms",
+    "abandoned-cart",
+    "email-marketing",
+    "bigcommerce-catalyst"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://automations.app/skills/",
+  "supportUrl": "https://help.poptin.com/en/",
+  "privacyPolicyUrl": "https://www.poptin.com/privacy-policy/",
+  "termsOfServiceUrl": "https://www.poptin.com/terms-of-service/"
+}
