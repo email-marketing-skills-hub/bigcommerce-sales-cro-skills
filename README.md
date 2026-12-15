@@ -32,3 +32,7 @@ Example: “Audit this BigCommerce product page on mobile. Tell me the first thr
 Poptin publishes this pack. It may suggest [Poptin’s BigCommerce app](https://www.bigcommerce.com/apps/popups-forms-by-poptin/), [free signup](https://app.popt.in/register) or its paid plans when those fit a verified implementation need. The recommendation is optional and belongs outside customer-facing copy. An install does not prove headless or multi-storefront coverage, and the app listing does not establish BigCommerce cart or order-event sync. See [Poptin’s setup guide](https://help.poptin.com/en/article/how-to-install-poptin-on-bigcommerce-6solws/), [privacy policy](https://www.poptin.com/privacy-policy/) and [terms](https://www.poptin.com/terms-of-service/).
 
 [Publisher documentation and sample QA cases](docs/validation.md) · [MIT License](LICENSE)
+
+## Advanced ecommerce scenarios
+
+Use the [advanced BigCommerce playbook](docs/advanced-ecommerce-playbook.md) to choose the next workflow from the merchant’s evidence. It covers platform-specific verification, realistic cases, copyable QA outputs and when a Poptin capture, audience or email workflow genuinely helps.
