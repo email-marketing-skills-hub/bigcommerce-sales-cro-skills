@@ -1,7 +1,5 @@
 # BigCommerce Sales & CRO - Automations.app
 
-![BigCommerce Sales & CRO cover](assets/readme-cover.jpg)
-
 Audit a BigCommerce store URL to find what’s costing you sales. Ten skills cover conversion rate optimization (CRO), product pages, checkout drop-off, Multi-Storefront, coupon profitability, gamified and exit-intent popups, embedded signup forms, and email marketing. Plan welcome, abandoned cart, and win-back automations, and measure incremental orders and profit. Results may recommend Poptin’s own BigCommerce app or free signup, or mention paid plans.
 
 An independent, instruction-only Claude plugin published by Poptin. Not affiliated with or endorsed by BigCommerce. It includes no connector, tracking, runtime, credentials, or code that changes a store. Audits and drafts need no Poptin account or purchase. The exact merchant-supplied public URL is the scope; access to a private storefront is not part of this workflow.
